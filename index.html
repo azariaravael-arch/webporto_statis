@@ -177,6 +177,10 @@ figure img{width:100%;height:122%;object-fit:cover}
 .p-gallery-grid-mobile{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .p-gallery-grid-desktop{display:grid;grid-template-columns:1fr;gap:14px}
 .p-gallery-grid-desktop.dual{grid-template-columns:1fr 1fr}
+.p-gallery-grid-desktop.inix-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+.inix-gallery .p-thumb-card{aspect-ratio:16/10;background:#111}
+.inix-gallery .p-thumb-card img{object-fit:contain}
+.inix-gallery .p-thumb-card:last-child{grid-column:1/-1}
 
 .p-thumb-card{position:relative;border-radius:12px;overflow:hidden;background:#151a21;border:1px solid rgba(239,233,221,.12);cursor:pointer;transition:transform .3s ease,border-color .3s ease;aspect-ratio:9/16}
 .p-gallery-grid-desktop .p-thumb-card{aspect-ratio:16/10}
@@ -385,13 +389,14 @@ html.static .ci,html.static .wipe{position:relative;clip-path:none;height:70vh}h
   <div class="wrap port-head">
     <span class="port-tag">BUKTI KARYA & SISTEM NYATA</span>
     <h2 class="port-title">Karya yang <span class="serif or">dibangun</span>, dirawat, dan diselesaikan.</h2>
-    <p class="port-sub">Kumpulan proyek desain UI/UX, aplikasi mobile & sistem web saat PKL 1 di Omahama, serta sistem pesanan khusus dari klien.</p>
+    <p class="port-sub">Kumpulan proyek desain UI/UX, aplikasi mobile, dan sistem web dari PKL 1, PKL 2, serta pesanan khusus dari klien.</p>
     
     <!-- Filter Kategori Proyek -->
     <div class="port-filters" role="tablist" aria-label="Filter Portofolio">
-      <button class="p-tab on" data-filter="all" data-mag>Semua Proyek <span class="cnt">5</span></button>
+      <button class="p-tab on" data-filter="all" data-mag>Semua Proyek <span class="cnt">6</span></button>
       <button class="p-tab" data-filter="desain" data-mag>Desain UI/UX (Video) <span class="cnt">1</span></button>
       <button class="p-tab" data-filter="pkl1" data-mag>PKL 1: Omahama <span class="cnt">3</span></button>
+      <button class="p-tab" data-filter="pkl2" data-mag>PKL 2: Inixindo <span class="cnt">1</span></button>
       <button class="p-tab" data-filter="klien" data-mag>Pesanan Klien <span class="cnt">1</span></button>
     </div>
   </div>
@@ -587,7 +592,55 @@ html.static .ci,html.static .wipe{position:relative;clip-path:none;height:70vh}h
       </div>
     </article>
 
-    <!-- 5. PESANAN KLIEN / USER: SISTEM WEB GEREJA (MUSA - GPSDI FILADELFIA) -->
+    <!-- 5. PKL 2: INIXLATTE WEBSITE DESIGN -->
+    <article class="port-item" data-cat="pkl2">
+      <div class="p-content-split">
+        <div class="p-info">
+          <div class="p-badge-wrap">
+            <span class="p-badge">PKL 2 · Inixindo Bandung</span>
+            <span class="p-badge neutral">Desain UI/UX Website</span>
+            <span class="p-badge neutral">Responsive Design</span>
+          </div>
+
+          <h3>Inixlatte — Desain Website Registrasi & Feedback</h3>
+          <p class="lead">
+            Merancang pengalaman website Inixlatte untuk memperkenalkan layanan pelatihan Inixindo Bandung, memudahkan registrasi kelas, serta menghadirkan alur feedback dan klaim souvenir.
+          </p>
+
+          <details class="p-features-details" open>
+            <summary class="p-features-summary">
+              <span>Ruang Lingkup Desain (4)</span>
+              <span class="sum-icon">▾</span>
+            </summary>
+            <ul class="p-features">
+              <li><i>✓</i> <div><strong>Landing page:</strong> Pengenalan layanan dan informasi program pelatihan.</div></li>
+              <li><i>✓</i> <div><strong>Registrasi kelas:</strong> Tampilan jadwal, pilihan kelas, dan alur pendaftaran peserta.</div></li>
+              <li><i>✓</i> <div><strong>Feedback:</strong> Form penilaian kelas beserta ringkasan hasil feedback.</div></li>
+              <li><i>✓</i> <div><strong>Klaim souvenir:</strong> Alur pemilihan hadiah dan pengisian informasi penerima.</div></li>
+            </ul>
+          </details>
+        </div>
+
+        <div class="p-gallery-wrap">
+          <div class="p-gallery-grid-desktop inix-gallery">
+            <div class="p-thumb-card" data-caption="Inixlatte — Landing Page dan Halaman Registrasi Kelas">
+              <img src="assets/Inixdesign/inixdesain1 (3).png" alt="Desain landing page dan registrasi website Inixlatte" loading="lazy">
+              <div class="p-thumb-overlay"><span>Landing page & registrasi</span></div>
+            </div>
+            <div class="p-thumb-card" data-caption="Inixlatte — Feedback Peserta dan Klaim Souvenir">
+              <img src="assets/Inixdesign/inixdesain1 (1).png" alt="Desain alur feedback dan klaim souvenir Inixlatte" loading="lazy">
+              <div class="p-thumb-overlay"><span>Feedback & souvenir</span></div>
+            </div>
+            <div class="p-thumb-card" data-caption="Inixlatte — Rancangan Tampilan Mobile">
+              <img src="assets/Inixdesign/inixdesan2.png" alt="Desain tampilan mobile website Inixlatte" loading="lazy">
+              <div class="p-thumb-overlay"><span>Desain tampilan mobile</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 6. PESANAN KLIEN / USER: SISTEM WEB GEREJA (MUSA - GPSDI FILADELFIA) -->
     <article class="port-item client-highlight" data-cat="klien">
       <div class="p-content-split">
         <div class="p-info">
